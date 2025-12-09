@@ -6,6 +6,7 @@ Image Steganography using Python |Tkinter |Pillow
 🖼️ Image Steganography using Python & Tkinter
 This project demonstrates Image Steganography, a technique used to hide secret messages inside an image without visibly altering it.
 A Graphical User Interface (GUI) is built using Tkinter for easy interaction, allowing users to encode and decode hidden messages inside images.
+
 🚀 Features
 - Simple & interactive Tkinter GUI
 - Encode secret message into an image
